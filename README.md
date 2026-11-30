@@ -2,6 +2,8 @@
 
 单文件 HTML，**412 KB**。梅花易数起卦（含起卦加数法）→ 京房纳甲取六爻地支 → 地支六合定六合彩生肖池 → 逐球开出。
 
+> 在线使用：<https://zykalaii.github.io/MarkSix/>
+
 ```bash
 python -m http.server 8000   # → http://localhost:8000，或直接双击 index.html
 ```
